@@ -1,0 +1,1 @@
+-maximumremovedandroidloglevel 3

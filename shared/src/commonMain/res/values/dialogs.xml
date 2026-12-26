@@ -1,0 +1,32 @@
+<resources>
+    <string name="rename">重命名</string>
+    <string name="export_kind">导出%1$s</string>
+    <string name="remove_kind">移除%1$s</string>
+    <string name="rename_kind">重命名%1$s</string>
+    <string name="kind_name">%1$s名称</string>
+    <string name="save">保存</string>
+    <string name="remove_title">移除「%1$s」？</string>
+    <string name="remove_exam_summary">本次考试的答题记录和成绩将一并移除，原题库不受影响。</string>
+    <string name="remove_kind_summary">将移除此%1$s和它的学习记录。其他题库、题单或考试中的相同题目会保留。</string>
+    <string name="remove">移除</string>
+
+    <string name="import_bank">导入题库</string>
+    <string name="import_name_hint">题库名称，留空自动命名</string>
+    <string name="confirm_import">导入</string>
+    <string name="manage_bookmarks">管理收藏</string>
+    <string name="bookmark_question">收藏本题</string>
+    <string name="existing_lists">已有题单</string>
+    <string name="new_list">新建题单</string>
+
+    <string name="finish_exam_title">结束考试？</string>
+    <string name="finish_exam_summary">已答 %1$d 题，还有 %2$d 题未答。标记为不会的题计入已答，不得分。交卷后可查看整张试卷的解析，不能继续作答。</string>
+    <string name="confirm_submission">确认交卷</string>
+    <string name="exam_requires_bank">请先导入含单选题、多选题或判断题的题库。</string>
+    <string name="acknowledge">知道了</string>
+    <string name="exam_source">来源题库</string>
+    <string name="exam_name">考试名称</string>
+    <string name="exam_question_count">出题数量</string>
+    <string name="exam_available_questions">可考 %1$d 题</string>
+    <string name="exam_count_hint">请输入 1 至 %1$d 之间的整数</string>
+    <string name="suggested_exam_name">%1$s · 考试</string>
+</resources>

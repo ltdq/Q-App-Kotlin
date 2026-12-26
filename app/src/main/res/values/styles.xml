@@ -1,0 +1,7 @@
+<resources>
+    <color name="iconBackground">#1816EE</color>
+    <style name="Theme.Qna" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">?android:attr/colorBackground</item>
+    </style>
+</resources>

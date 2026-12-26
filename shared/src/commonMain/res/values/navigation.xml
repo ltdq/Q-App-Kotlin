@@ -1,0 +1,24 @@
+<resources>
+    <string name="import_json">导入 JSON</string>
+    <string name="collapse_sidebar">收起侧栏</string>
+    <string name="open_library">打开题库</string>
+    <string name="collapse_section">收起%1$s</string>
+    <string name="expand_section">展开%1$s</string>
+    <string name="no_banks_or_questions_found">没找到相关题库或题目</string>
+    <string name="no_favorites_found">没找到相关收藏</string>
+    <string name="no_exams_found">没找到相关考试</string>
+    <string name="exam_count">%1$d 场考试</string>
+    <string name="question_list_count">%1$d 个题单</string>
+    <string name="exam_score_heading">答对数 / 总题数</string>
+    <string name="exam_score_description">共 %1$d 题，答对 %2$d 题</string>
+    <string name="exam_score">%1$d/%2$d</string>
+    <string name="bank_question_count">%1$d 题</string>
+    <string name="manage_bank_kind">管理%1$s</string>
+
+    <string name="previous_question">上一题</string>
+    <string name="next_question">下一题</string>
+    <string name="skip_question">不会，查看解析</string>
+    <string name="collapse_explanation">收起讲解</string>
+    <string name="show_explanation">查看讲解</string>
+    <string name="exam_progress">第 %1$d / %2$d 题</string>
+</resources>

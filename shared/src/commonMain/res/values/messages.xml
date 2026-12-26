@@ -1,0 +1,15 @@
+<resources>
+    <string name="error_load_library">无法打开题库，请检查设备存储空间。</string>
+    <string name="error_open_bank">无法打开这个题库。</string>
+    <string name="error_open_question">无法打开这道题。</string>
+    <string name="error_create_list">未能创建题单。</string>
+    <string name="error_create_exam">未能创建考试。</string>
+    <string name="error_remove_bank">未能移除题库。</string>
+    <string name="error_rename">重命名失败。</string>
+    <string name="error_import_bank">导入失败，请检查文件是否可读。</string>
+    <string name="error_export_bank">导出失败，请检查文件写入权限。</string>
+    <string name="error_save_progress">未能保存学习进度。</string>
+    <string name="error_save_bookmark">未能保存收藏。</string>
+    <string name="bank_imported">已将 %1$d 道题导入「%2$s」</string>
+    <string name="bank_exported">题库已导出</string>
+</resources>
